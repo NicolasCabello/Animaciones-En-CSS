@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apple Store — Productos premium con diseño minimalista">
+  <title>Apple Store </title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Menú principal">
+    <div class="logo">
+      <svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+      </svg>
+      <span class="logo-text">Apple Store</span>
+    </div>
+
+    <nav class="nav-menu">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#destacados">Destacados</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <section id="inicio" class="hero">
+      <h1 class="hero-title">Piensa diferente.</h1>
+      <p class="hero-subtitle">
+        Descubre la última generación de dispositivos Apple. Diseño icónico,
+        rendimiento excepcional y una experiencia sin igual.
+      </p>
+      <a href="#productos" class="hero-cta">Explorar productos</a>
+    </section>
+
+    <section id="productos" class="gallery-section">
+      <header class="section-header">
+        <h2>Productos</h2>
+        <p>Pasa el cursor sobre cada imagen para verla en color.</p>
+      </header>
+
+      <div class="gallery">
+        <article class="gallery-item">
+          <div class="gallery-image-wrapper">
+            <img
+              src="css/imgs/iphone.jpg"
+              alt="iPhone 15 Pro en titánio natural"
+              loading="lazy"
+            >
+            <div class="gallery-overlay">
+              <h3>iPhone 15 Pro</h3>
+              <p>Desde $999.990</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <div class="gallery-image-wrapper">
+            <img
+              src="css/imgs/macbook.jpg"
+              alt="MacBook Pro sobre escritorio minimalista"
+              loading="lazy"
+            >
+            <div class="gallery-overlay">
+              <h3>MacBook Pro</h3>
+              <p>Desde $1.599.000</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <div class="gallery-image-wrapper">
+            <img
+              src="css/imgs/ipad.jpg"
+              alt="iPad Pro con Apple Pencil"
+              loading="lazy"
+            >
+            <div class="gallery-overlay">
+              <h3>iPad Pro</h3>
+              <p>Desde $799.000</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <div class="gallery-image-wrapper">
+            <img
+              src="css/imgs/apple-watch.jpg"
+              alt="Apple Watch en muñeca"
+              loading="lazy"
+            >
+            <div class="gallery-overlay">
+              <h3>Apple Watch</h3>
+              <p>Desde $399.000</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <div class="gallery-image-wrapper">
+            <img
+              src="css/imgs/airpods.jpg"
+              alt="AirPods Pro en estuche de carga"
+              loading="lazy"
+            >
+            <div class="gallery-overlay">
+              <h3>AirPods Pro</h3>
+              <p>Desde $249.000</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <div class="gallery-image-wrapper">
+            <img
+              src="css/imgs/imac.jpg"
+              alt="iMac de escritorio en espacio de trabajo"
+              loading="lazy"
+            >
+            <div class="gallery-overlay">
+              <h3>iMac</h3>
+              <p>Desde $1.299.000</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="destacados" class="featured-section">
+      <header class="section-header">
+        <h2>Destacados</h2>
+        <p>Lo más nuevo de la colección Apple.</p>
+      </header>
+
+      <div class="featured-grid">
+        <article class="featured-card">
+          <span class="featured-badge">Nuevo</span>
+          <h3>Vision Pro</h3>
+          <p>Realidad espacial que redefine cómo trabajas, te conectas y te entretienes.</p>
+        </article>
+
+        <article class="featured-card">
+          <span class="featured-badge">Popular</span>
+          <h3>Mac Studio</h3>
+          <p>Potencia profesional en un diseño compacto. Rendimiento sin compromisos.</p>
+        </article>
+
+        <article class="featured-card">
+          <span class="featured-badge">Oferta</span>
+          <h3>Apple One</h3>
+          <p>Todos tus servicios favoritos en un solo plan. Música, TV+, Arcade y más.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer">
+    <div class="footer-contact">
+      <h2>Contacto</h2>
+      <address>
+        <p>Apple Store Chile</p>
+        <p>Av. Costanera 3900, Las Condes, Santiago</p>
+        <p>
+          <a href="mailto:contacto@applestore.cl">contacto@applestore.cl</a>
+        </p>
+        <p>
+          <a href="tel:+56223456789">+56 2 2345 6789</a>
+        </p>
+      </address>
+    </div>
+
+    <div class="footer-social">
+      <h2>Síguenos</h2>
+      <ul class="social-links">
+        <li>
+          <a href="https://twitter.com/apple" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+            Twitter
+          </a>
+        </li>
+        <li>
+          <a href="https://instagram.com/apple" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            Instagram
+          </a>
+        </li>
+        <li>
+          <a href="https://youtube.com/apple" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            YouTube
+          </a>
+        </li>
+        <li>
+          <a href="https://facebook.com/apple" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            Facebook
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <p class="footer-copy">&copy; 2026 Apple Store. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
